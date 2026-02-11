@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ThermoSync | Smart Temperature Converter</title>
+
+<link rel="stylesheet" href="style3.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="app">
+
+   
+    <div class="header">
+        <h1>🌡 ThermoSync</h1>
+        <p>Smart Climate Unit Converter</p>
+    </div>
+
+ 
+    <div class="card">
+
+ 
+        <div class="input-group">
+            <label>Enter Temperature</label>
+            <input type="text" id="degrees" placeholder="e.g. 98.6">
+            <small id="error" class="error"></small>
+        </div>
+
+      
+        <div class="unit-section">
+
+            <div class="unit-box">
+                <label>From</label>
+                <select id="from">
+                    <option value="Celsius">Celsius</option>
+                    <option value="Fahrenheit">Fahrenheit">Fahrenheit</option>
+                    <option value="Kelvin">Kelvin</option>
+                </select>
+            </div>
+
+           
+            <button id="swap" class="swap-btn">
+                <i class="fa-solid fa-right-left"></i>
+            </button>
+
+            <div class="unit-box">
+                <label>To</label>
+                <select id="to">
+                    <option value="Fahrenheit">Fahrenheit</option>
+                    <option value="Celsius">Celsius</option>
+                    <option value="Kelvin">Kelvin</option>
+                </select>
+            </div>
+
+        </div>
+
+        
+        <div class="result-box">
+            <h3>Result</h3>
+            <div id="result">—</div>
+            <button id="copyBtn"><i class="fa-regular fa-copy"></i> Copy</button>
+        </div>
+
+    </div>
+
+    
+    <div class="history">
+        <h3>Recent Conversions</h3>
+        <ul id="historyList"></ul>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
